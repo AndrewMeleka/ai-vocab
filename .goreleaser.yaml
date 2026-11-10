@@ -61,6 +61,27 @@ changelog:
       - "Merge pull request"
       - "Merge branch"
 
+# Casks/vocab.rb in this repo, so it doubles as a tap:
+#   brew tap AndrewMeleka/vocab https://github.com/AndrewMeleka/vocab
+#   brew install --cask AndrewMeleka/vocab/vocab
+homebrew_casks:
+  - name: vocab
+    ids:
+      - vocab
+    repository:
+      owner: AndrewMeleka
+      name: vocab
+      branch: main
+    directory: Casks
+    homepage: https://github.com/AndrewMeleka/vocab
+    description: Terminal vocabulary trainer
+    binaries:
+      - vocab
+    commit_author:
+      name: goreleaserbot
+      email: bot@goreleaser.com
+    commit_msg_template: "brew: vocab {{ .Tag }}"
+
 release:
   github:
     owner: AndrewMeleka
